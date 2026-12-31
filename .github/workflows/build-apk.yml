@@ -19,7 +19,7 @@ jobs:
         env:
           ANDROID_NDK_HOME: /usr/local/lib/android/sdk/ndk/27.0.12077973
           ANDROID_NDK_ROOT: /usr/local/lib/android/sdk/ndk/27.0.12077973
-        run: flutter build apk --release --stacktrace
+        run: flutter build apk --release
       - uses: actions/upload-artifact@v4
         with:
           name: rehmniya-canteen-apk
